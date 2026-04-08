@@ -1,3 +1,9 @@
+"""Poisson distribution is used when:
+
+1.Counting events (like rain, calls, accidents)
+2. In a fixed time period
+3. With an average rate (λ)"""
+
 import scipy.stats as stats
 
 # expected value = 10, probability of observing 6
